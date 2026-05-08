@@ -1,0 +1,6 @@
+fastapi
+pydantic
+psycopg[binary]
+sentence-transformers
+pipe
+uvicorn[standard]

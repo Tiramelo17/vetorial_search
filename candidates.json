@@ -1,0 +1,176 @@
+[
+  {
+    "id": "cand_001",
+    "name": "Alice Silva",
+    "profile_description": "backend developer focused on microservices, spring boot, and messaging",
+    "experiences": [
+      {
+        "job_title": "Senior Software Engineer",
+        "job_description": "built reactive apis with spring boot webflux, kafka, and mongodb"
+      },
+      {
+        "job_title": "Backend Developer",
+        "job_description": "created rest apis, ci cd pipelines, and integrations with legacy systems"
+      },
+      {
+        "job_title": "Software Engineer",
+        "job_description": "maintained java services, unit tests, and performance monitoring"
+      }
+    ]
+  },
+  {
+    "id": "cand_002",
+    "name": "Bruno Costa",
+    "profile_description": "data engineer with pipelines, etl, and cloud storage experience",
+    "experiences": [
+      {
+        "job_title": "Data Engineer",
+        "job_description": "built etl pipelines with python, airflow, and s3"
+      },
+      {
+        "job_title": "Analytics Engineer",
+        "job_description": "modeled data in dbt, created dashboards, and optimized queries"
+      }
+    ]
+  },
+  {
+    "id": "cand_003",
+    "name": "Carla Nunes",
+    "profile_description": "frontend engineer with react, typescript, and design systems",
+    "experiences": [
+      {
+        "job_title": "Frontend Engineer",
+        "job_description": "built ui components with react, hooks, and storybook"
+      },
+      {
+        "job_title": "Web Developer",
+        "job_description": "implemented responsive pages, accessibility, and performance fixes"
+      },
+      {
+        "job_title": "UI Engineer",
+        "job_description": "created design system tokens and reusable components"
+      }
+    ]
+  },
+  {
+    "id": "cand_004",
+    "name": "Diego Lima",
+    "profile_description": "devops engineer focused on kubernetes, ci cd, and cloud automation",
+    "experiences": [
+      {
+        "job_title": "DevOps Engineer",
+        "job_description": "managed kubernetes clusters, helm charts, and monitoring"
+      },
+      {
+        "job_title": "Site Reliability Engineer",
+        "job_description": "built observability stack with prometheus and grafana"
+      }
+    ]
+  },
+  {
+    "id": "cand_005",
+    "name": "Elisa Rocha",
+    "profile_description": "product manager with agile delivery and roadmap planning",
+    "experiences": [
+      {
+        "job_title": "Product Manager",
+        "job_description": "defined product roadmap, ran discovery, and prioritized backlog"
+      },
+      {
+        "job_title": "Business Analyst",
+        "job_description": "mapped requirements, documented processes, and aligned stakeholders"
+      }
+    ]
+  },
+  {
+    "id": "cand_006",
+    "name": "Felipe Mendes",
+    "profile_description": "mobile developer with android, kotlin, and clean architecture",
+    "experiences": [
+      {
+        "job_title": "Android Developer",
+        "job_description": "built android apps with kotlin, coroutines, and mvvm"
+      },
+      {
+        "job_title": "Mobile Engineer",
+        "job_description": "improved app performance, crash reporting, and release automation"
+      },
+      {
+        "job_title": "Software Engineer",
+        "job_description": "integrated apis, push notifications, and analytics"
+      }
+    ]
+  },
+  {
+    "id": "cand_007",
+    "name": "Giovana Alves",
+    "profile_description": "qa engineer focused on automation, test strategy, and quality metrics",
+    "experiences": [
+      {
+        "job_title": "QA Engineer",
+        "job_description": "created automated tests with selenium and pytest"
+      },
+      {
+        "job_title": "Test Automation Engineer",
+        "job_description": "maintained ci pipelines for tests and improved coverage"
+      }
+    ]
+  },
+  {
+    "id": "cand_008",
+    "name": "Henrique Souza",
+    "profile_description": "full stack developer with node, java, and cloud services",
+    "experiences": [
+      {
+        "job_title": "Full Stack Developer",
+        "job_description": "built node apis, react frontend, and postgres database"
+      },
+      {
+        "job_title": "Backend Developer",
+        "job_description": "implemented java services, spring boot, and redis caching"
+      },
+      {
+        "job_title": "Cloud Engineer",
+        "job_description": "worked with aws lambda, api gateway, and terraform"
+      },
+      {
+        "job_title": "Software Engineer",
+        "job_description": "improved logging, tracing, and error handling"
+      }
+    ]
+  },
+  {
+    "id": "cand_009",
+    "name": "Isabela Cardoso",
+    "profile_description": "data scientist with machine learning and model deployment",
+    "experiences": [
+      {
+        "job_title": "Data Scientist",
+        "job_description": "trained models with python, pandas, and scikit learn"
+      },
+      {
+        "job_title": "ML Engineer",
+        "job_description": "deployed models with fastapi, docker, and mlflow"
+      },
+      {
+        "job_title": "Research Analyst",
+        "job_description": "performed experiments, feature engineering, and evaluation"
+      }
+    ]
+  },
+  {
+    "id": "cand_010",
+    "name": "Joao Pereira",
+    "profile_description": "security engineer with threat modeling and app security",
+    "experiences": [
+      {
+        "job_title": "Security Engineer",
+        "job_description": "reviewed code for vulnerabilities, and enforced security policies"
+      },
+      {
+        "job_title": "Application Security Analyst",
+        "job_description": "performed pen tests, risk assessments, and remediation plans"
+      }
+    ]
+  }
+]

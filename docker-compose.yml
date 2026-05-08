@@ -1,0 +1,15 @@
+services:
+  postgres:
+    image: pgvector/pgvector:pg16
+    container_name: vetorial_search_postgres
+    environment:
+      POSTGRES_DB: vetorial_search
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: postgres
+    ports:
+      - "5432:5432"
+    volumes:
+      - vetorial_search_pgdata:/var/lib/postgresql/data
+
+volumes:
+  vetorial_search_pgdata:
